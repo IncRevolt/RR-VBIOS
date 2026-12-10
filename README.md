@@ -1,5 +1,7 @@
 # Renewable Revolt — Polaris VBIOS Vault
 
+**Version:** 1.0.0
+
 Recovered, UEFI-converted, and validated AMD Polaris graphics BIOSes, with the
 documentation to flash them, maintained by **Renewable Revolt, Inc.** — a
 veteran-owned 501(c)(3) nonprofit that recovers enterprise and mining e-waste
